@@ -1,0 +1,6 @@
+# Boot the e-Reader+ and stop at its main menu.
+frames 360
+press A 6 60
+frames 240
+save boot.ss
+shot boot_menu.png

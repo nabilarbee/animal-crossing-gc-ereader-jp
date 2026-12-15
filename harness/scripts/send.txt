@@ -1,0 +1,10 @@
+# Choose ゲームキューブとつうしん (with GameCube), then send the e-Reader program the way the
+# GameCube does (mGcgba_send_eAppri in ac-decomp),
+# answering the reader's game code with "PSAJ", then let the program start.
+# send.bin comes from tools/make_send.py.
+load comm.ss
+press A 4 60
+sendprog send.bin PSAJ 3000
+frames 1500
+save ready.ss
+shot ready.png

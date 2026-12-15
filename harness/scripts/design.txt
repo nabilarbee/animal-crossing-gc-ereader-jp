@@ -1,0 +1,5 @@
+# Able Sisters: ask for a design card (0xFFFE0108). Run with READSIZE=544 (0x220 bytes).
+load ready.ss
+readletter FFFE0108 design_out.bin card.raw
+frames 30
+shot design.png

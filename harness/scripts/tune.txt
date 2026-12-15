@@ -1,0 +1,5 @@
+# Town tune board: ask for a town tune card (0xFFFE010B). Run with READSIZE=16.
+load ready.ss
+readletter FFFE010B tune_out.bin card.raw
+frames 30
+shot tune.png

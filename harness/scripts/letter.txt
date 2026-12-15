@@ -1,0 +1,5 @@
+# Post office terminal: ask for a letter card (0xFFFE010C), scan card.raw, save the 256-byte letter.
+load ready.ss
+readletter FFFE010C letter_out.bin card.raw
+frames 30
+shot letter.png

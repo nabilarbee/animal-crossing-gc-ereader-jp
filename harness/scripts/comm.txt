@@ -1,0 +1,7 @@
+# Main menu -> つうしん (communication): the GameCube / GBA submenu.
+load boot.ss
+press DOWN 4 30
+press A 4 120
+frames 120
+save comm.ss
+shot comm.png
